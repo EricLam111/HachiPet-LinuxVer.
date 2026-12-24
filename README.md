@@ -72,9 +72,9 @@ Hajimi0721owo/HachiPet
 两端都需要可用的 WebGL 2。如系统拦截未签名应用，请核对来源或按 [构建说明](BUILD.md) 在本机自行编译，保留系统安全设置。
 
 <details>
-<summary><strong>版本与验证状态</strong>　0.3 待审版实测范围</summary>
+<summary><strong>版本与验证状态</strong>　0.3 源码预览版实测范围</summary>
 
-- **当前阶段**：`0.3 待审版`，尚未开放公开预编译下载入口；已有源码可按 [BUILD.md](BUILD.md) 在本机生成完整应用。
+- **当前阶段**：`0.3 源码预览版`，暂未提供预编译安装包；已有源码可按 [BUILD.md](BUILD.md) 在本机生成完整应用。
 - **Mac**：已在 macOS 26.3（Apple 芯片）构建并通过透明窗口自测；本地签名，未经 Apple 公证。
 - **Windows x64 预览**：目前仅在 Mac 交叉编译并以模拟数据检查部分逻辑，候选版尚未在真实 Windows 上运行。
 
